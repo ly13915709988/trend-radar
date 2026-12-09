@@ -47,7 +47,7 @@ class RadarConfig:
     """雷达配置。"""
 
     platforms: List[str] = field(default_factory=lambda: [
-        "weibo", "bilibili", "zhihu", "douyin", "reddit", "hackernews",
+        "hackernews", "github", "douyin", "toutiao", "bilibili", "wikipedia",
     ])
     top_n: int = 20
     rising_threshold: float = 0.3       # 增长率阈值
