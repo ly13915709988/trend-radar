@@ -16,7 +16,7 @@
 ## Quickstart
 
 ```bash
-pip install -e .
+pip install rising-radar
 trend-radar scan --platforms hackernews,reddit --top 10
 trend-radar scan --platforms weibo,douyin --json -o result.json
 ```
