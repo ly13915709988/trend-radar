@@ -17,7 +17,7 @@ Key design decisions:
 - Feishu / generic webhook push for automated alerts
 - Zero heavy deps (just requests)
 
-Install: `pip install trend-radar` (pending PyPI publish) or `pip install -e .`
+Install: `pip install -e .`  (PyPI publish pending — see README for updates)
 Run: `trend-radar scan --platforms hackernews,github --top 10`
 
 Repo: https://github.com/ly13915709988/trend-radar
@@ -43,7 +43,7 @@ Features:
 - Rising-phase detection with configurable threshold
 - CLI + Python API
 
-`pip install trend-radar` (pending) / `git clone` + `pip install -e .`
+`git clone` + `pip install -e .`  (PyPI publish pending)
 
 Repo: https://github.com/ly13915709988/trend-radar
 
@@ -63,7 +63,7 @@ Repo: https://github.com/ly13915709988/trend-radar
 - 飞书 / 通用 webhook 推送
 - 可插拔采集器，方便扩展新平台
 
-安装：`pip install trend-radar`（PyPI 待发布）或 `git clone` + `pip install -e .`
+安装：`git clone` + `pip install -e .`（PyPI 待发布）
 
 使用：`trend-radar scan --platforms weibo,douyin --top 10`
 
