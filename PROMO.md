@@ -11,6 +11,7 @@ I built trend-radar because I was tired of "what's hot" lists that only show alr
 trend-radar scans 14 platforms (HackerNews, GitHub, Reddit, Weibo, Bilibili, Zhihu, Douyin, Toutiao, Wikipedia, ProductHunt, Lobsters, etc.) and ranks topics by **interaction growth rate**, not absolute heat. A topic with 500 likes growing 100% in 24h ranks above one with 50,000 likes growing 2%.
 
 Key design decisions:
+
 - Rising-phase detection: growth_rate >= threshold (default 30%), not just "top N"
 - Local JSON history store for growth calculation (no external DB needed)
 - Pluggable collectors (BaseCollector interface, easy to add new platforms)
@@ -37,6 +38,7 @@ Most "trending" tools show you what's already viral. trend-radar instead tracks 
 Platforms: HN, GitHub, Reddit, Weibo, Bilibili, Zhihu, Douyin, Toutiao, Wikipedia, ProductHunt, Lobsters, Kuaishou, Douban.
 
 Features:
+
 - Pluggable collectors (BaseCollector interface)
 - Local JSON history for growth calculation
 - Feishu/generic webhook push
@@ -96,6 +98,5 @@ GitHub: https://github.com/ly13915709988/trend-radar
 
 14 platforms · pluggable collectors · Feishu/webhook push · CLI + Python API
 
+pip install rising-radar
 github.com/ly13915709988/trend-radar
-EOF
-echo "PROMO written"
