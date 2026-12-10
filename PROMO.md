@@ -100,3 +100,17 @@ GitHub: https://github.com/ly13915709988/trend-radar
 
 pip install rising-radar
 github.com/ly13915709988/trend-radar
+
+---
+
+## 推广记录（已发布）
+
+| 平台 | 链接 | 发布日期 | 状态 |
+|---|---|---|---|
+| 稀土掘金 | https://juejin.cn/post/7717488761009831946 | 2026-12-10 | 已发布 |
+| Reddit r/LLMDevs | https://www.reddit.com/r/LLMDevs/comments/1yhduiy/i_built_a_cli_that_finds_rising_not_just_hot/ | 2026-12-10 | 已发布 |
+
+### 待发布
+- Hacker News (Show HN)
+- V2EX
+- Twitter/X
