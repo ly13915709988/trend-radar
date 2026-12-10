@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "trend-radar"
+name = "rising-radar"
 version = "0.1.0"
 description = "Global hot-topic radar: capture rising trends across platforms by interaction growth rate"
 readme = "README.md"
@@ -26,6 +26,7 @@ rich = ["rich>=13"]
 push = ["requests>=2.31"]
 
 [project.scripts]
+rising-radar = "trend_radar.cli:main"
 trend-radar = "trend_radar.cli:main"
 
 [tool.setuptools.packages.find]
